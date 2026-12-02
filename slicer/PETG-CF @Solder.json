@@ -1,0 +1,98 @@
+{
+    "type": "filament",
+    "name": "PETG-CF @Solder",
+    "from": "User",
+    "inherits": "Generic PETG @System",
+    "instantiation": "true",
+    "filament_vendor": [
+        "Numakers"
+    ],
+    "filament_type": [
+        "PETG-CF"
+    ],
+    "filament_notes": [
+        "Numakers PETG-CF Purple, 10% chopped carbon fibre. Not printed yet. Solder 0.8 only: it needs a hardened nozzle, and the 0.8 is hardened steel. Nozzle 250 first layer / 245 after, fan 5-40, slowdown 6 s, cooling 30 s, density and max volumetric speed 11.5 are the Numakers A1 mini profile. Bed 80, flow ratio 0.84, pressure advance 0.08, retraction and z hop are from PETG @Solder, not measured on this filament: run the flow squares first. Overhang fan is 40, not the vendor 100: the heater runs at 0.22-0.235 of its 0.25 max_power cap at 240 C with the fan on. Dry 65 C for 6-8 h. Never above 260 C."
+    ],
+    "nozzle_temperature": [
+        "245"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "250"
+    ],
+    "hot_plate_temp": [
+        "80"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "80"
+    ],
+    "textured_plate_temp": [
+        "80"
+    ],
+    "textured_plate_temp_initial_layer": [
+        "80"
+    ],
+    "fan_min_speed": [
+        "5"
+    ],
+    "fan_max_speed": [
+        "40"
+    ],
+    "fan_cooling_layer_time": [
+        "30"
+    ],
+    "slow_down_layer_time": [
+        "6"
+    ],
+    "slow_down_min_speed": [
+        "10"
+    ],
+    "close_fan_the_first_x_layers": [
+        "1"
+    ],
+    "overhang_fan_speed": [
+        "40"
+    ],
+    "overhang_fan_threshold": [
+        "50%"
+    ],
+    "filament_max_volumetric_speed": [
+        "11.5"
+    ],
+    "filament_flow_ratio": [
+        "0.84"
+    ],
+    "filament_retraction_length": [
+        "0.9"
+    ],
+    "compatible_printers": [
+        "Solder 0.8"
+    ],
+    "version": "2.4.0.3",
+    "filament_settings_id": [
+        "PETG-CF @Solder"
+    ],
+    "filament_start_gcode": [
+        "SET_PRESSURE_ADVANCE ADVANCE=0.08 ; from PETG @Solder, not measured on PETG-CF"
+    ],
+    "filament_retract_lift_enforce": [
+        "Top Only"
+    ],
+    "filament_z_hop": [
+        "0.4"
+    ],
+    "default_filament_colour": [
+        "#655E88"
+    ],
+    "filament_density": [
+        "1.25"
+    ],
+    "required_nozzle_HRC": [
+        "40"
+    ],
+    "nozzle_temperature_range_low": [
+        "230"
+    ],
+    "nozzle_temperature_range_high": [
+        "260"
+    ]
+}

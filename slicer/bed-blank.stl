@@ -1,0 +1,86 @@
+solid bed
+facet normal 0 0 0
+ outer loop
+  vertex -117.5 -117.5 -1
+  vertex -117.5 117.5 -1
+  vertex 117.5 117.5 -1
+ endloop
+endfacet
+facet normal 0 0 0
+ outer loop
+  vertex -117.5 -117.5 -1
+  vertex 117.5 117.5 -1
+  vertex 117.5 -117.5 -1
+ endloop
+endfacet
+facet normal 0 0 0
+ outer loop
+  vertex -117.5 -117.5 0
+  vertex 117.5 -117.5 0
+  vertex 117.5 117.5 0
+ endloop
+endfacet
+facet normal 0 0 0
+ outer loop
+  vertex -117.5 -117.5 0
+  vertex 117.5 117.5 0
+  vertex -117.5 117.5 0
+ endloop
+endfacet
+facet normal 0 0 0
+ outer loop
+  vertex -117.5 -117.5 -1
+  vertex 117.5 -117.5 -1
+  vertex 117.5 -117.5 0
+ endloop
+endfacet
+facet normal 0 0 0
+ outer loop
+  vertex -117.5 -117.5 -1
+  vertex 117.5 -117.5 0
+  vertex -117.5 -117.5 0
+ endloop
+endfacet
+facet normal 0 0 0
+ outer loop
+  vertex -117.5 117.5 -1
+  vertex -117.5 117.5 0
+  vertex 117.5 117.5 0
+ endloop
+endfacet
+facet normal 0 0 0
+ outer loop
+  vertex -117.5 117.5 -1
+  vertex 117.5 117.5 0
+  vertex 117.5 117.5 -1
+ endloop
+endfacet
+facet normal 0 0 0
+ outer loop
+  vertex -117.5 -117.5 -1
+  vertex -117.5 -117.5 0
+  vertex -117.5 117.5 0
+ endloop
+endfacet
+facet normal 0 0 0
+ outer loop
+  vertex -117.5 -117.5 -1
+  vertex -117.5 117.5 0
+  vertex -117.5 117.5 -1
+ endloop
+endfacet
+facet normal 0 0 0
+ outer loop
+  vertex 117.5 -117.5 -1
+  vertex 117.5 117.5 -1
+  vertex 117.5 117.5 0
+ endloop
+endfacet
+facet normal 0 0 0
+ outer loop
+  vertex 117.5 -117.5 -1
+  vertex 117.5 117.5 0
+  vertex 117.5 -117.5 0
+ endloop
+endfacet
+endsolid bed

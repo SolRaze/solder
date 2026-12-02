@@ -1,0 +1,91 @@
+{
+    "bed_custom_texture": "/Users/sol/Projects/Devices/solder/devices/printer/slicer/bed-blank.svg",
+    "before_layer_change_gcode": ";BEFORE_LAYER_CHANGE\n;[layer_z]",
+    "default_filament_profile": [
+        "PETG @Solder"
+    ],
+    "default_print_profile": "Opaque 0.30 @Solder 0.8",
+    "deretraction_speed": [
+        "35"
+    ],
+    "extruder_clearance_height_to_rod": "36",
+    "extruder_clearance_radius": "45",
+    "from": "User",
+    "gcode_flavor": "klipper",
+    "host_type": "moonraker",
+    "inherits": "Creality Ender-3 0.8 nozzle",
+    "layer_change_gcode": ";AFTER_LAYER_CHANGE\n;[layer_z]\nPLR_SAVE",
+    "machine_end_gcode": "END_PRINT",
+    "machine_max_acceleration_e": [
+        "1000",
+        "1000"
+    ],
+    "machine_max_acceleration_extruding": [
+        "1000",
+        "1000"
+    ],
+    "machine_max_acceleration_travel": [
+        "1000",
+        "1000"
+    ],
+    "machine_max_acceleration_x": [
+        "1000",
+        "1000"
+    ],
+    "machine_max_acceleration_y": [
+        "1000",
+        "1000"
+    ],
+    "machine_max_speed_e": [
+        "25",
+        "25"
+    ],
+    "machine_max_speed_x": [
+        "200",
+        "200"
+    ],
+    "machine_max_speed_y": [
+        "200",
+        "200"
+    ],
+    "machine_max_speed_z": [
+        "5",
+        "5"
+    ],
+    "machine_pause_gcode": "PAUSE",
+    "machine_start_gcode": "START_PRINT BED_TEMP=[first_layer_bed_temperature] EXTRUDER_TEMP=[first_layer_temperature]",
+    "name": "Solder 0.8",
+    "print_host": "https://solder.knave",
+    "printable_area": [
+        "0x0",
+        "235x0",
+        "235x235",
+        "0x235"
+    ],
+    "printable_height": "200",
+    "printer_agent": "moonraker",
+    "printer_extruder_id": [
+        "1"
+    ],
+    "printer_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "printer_notes": "Same machine as Solder with the 0.8 mm nozzle fitted. Ender 3 frame, V4.2.7 board, Klipper on knave in Docker, direct drive, Ender-3 V3 SE hotend, PTFE in the melt zone, never above 260 C. Limits match printer.cfg: max_velocity 150, max_accel 500. Layer range 0.16 to 0.64 from the parent. printer.cfg nozzle_diameter must read 0.800 while this nozzle is fitted. Volumetric flow is capped by the filament presets; a 0.8 nozzle hits that cap at every layer height, so speed fields above the cap do nothing.",
+    "printer_settings_id": "Solder 0.8",
+    "wipe_distance": [
+        "2"
+    ],
+    "retraction_length": [
+        "0.9"
+    ],
+    "retraction_speed": [
+        "35"
+    ],
+    "thumbnails": "32x32/PNG, 400x400/PNG",
+    "version": "2.3.2.75",
+    "z_hop": [
+        "0.4"
+    ],
+    "bed_exclude_area": [],
+    "bed_custom_model": "/Users/sol/Projects/Devices/solder/devices/printer/slicer/bed-blank.stl"
+}
